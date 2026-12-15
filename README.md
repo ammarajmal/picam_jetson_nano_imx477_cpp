@@ -49,7 +49,7 @@ IMX477 ──CSI──► nvarguscamerasrc ──► nvvidconv (GPU) ──► O
 
 **2. Live CSI view (C++)**
 ```bash
-git clone https://github.com/ammarajmal/picam_jetson_nano_imx477_cpp.git && cd picam_jetson_nano_imx477_cpp
+git clone https://github.com/ammarajmal/jetson-csi-camera-aruco-pose.git && cd jetson-csi-camera-aruco-pose
 cmake -S . -B build && cmake --build build
 ./build/csi_camera 1280 720 60     # width height fps [flip] [sensor_id]; ESC to quit
 ```
