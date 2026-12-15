@@ -1,5 +1,2 @@
-build/
-__pycache__/
-.vscode/
-*.pyc
-.pytest_cache/
+
+.vscode/c_cpp_properties.json
